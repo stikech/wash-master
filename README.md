@@ -1,5 +1,8 @@
 # WASH МАСТЕР
 
+🌐 **Живой сайт (PWA):** https://wash-master-three.vercel.app  
+📱 **Демо-версия с QR-бирками и трекером:** https://wash-master-app.vercel.app ([репозиторий](https://github.com/stikech/wash-master-app))
+
 Система управления прачечной ковров: предприятия, заказы, рейсы, стирка, упаковка, тарифы и выручка.
 
 ## Роли
