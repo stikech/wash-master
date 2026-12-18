@@ -1,0 +1,1 @@
+REVOKE ALL ON FUNCTION public.sync_order_from_carpets() FROM PUBLIC, anon, authenticated;

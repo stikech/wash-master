@@ -1,0 +1,1 @@
+CREATE POLICY "carpets_delete_admin" ON public.carpets FOR DELETE TO authenticated USING (has_role(auth.uid(), 'admin'::app_role));
